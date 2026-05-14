@@ -66,17 +66,8 @@ Mi formación como **atleta universitario** me ha brindado la disciplina y la re
 
 ---
 
-## 📈 Estadísticas
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jose-melgar&show_icons=true&theme=tokyonight&count_private=true" alt="Jose Melgar's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jose-melgar&layout=compact&theme=tokyonight" alt="Top Langs" />
-</p>
-
----
-
 ## 📫 Contacto
 - **LinkedIn:** [linkedin.com/in/josé-guillermo-melgar-puertas](https://www.linkedin.com/in/josé-guillermo-melgar-puertas-abb1712bb)
-- **Portafolio:** [jose-melgar.github.io](https://jose-melgar.github.io/Portafolio_Jose-Melgar/)
 - **Email:** [melgarpuertasjose@gmail.com](mailto:melgarpuertasjose@gmail.com)
 
 ---
