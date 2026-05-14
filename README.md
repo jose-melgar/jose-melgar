@@ -4,7 +4,6 @@
 <p align="left">
  <a href="https://www.linkedin.com/in/josé-guillermo-melgar-puertas-abb1712bb" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
  <a href="mailto:melgarpuertasjose@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
- <a href="https://jose-melgar.github.io/Portafolio_Jose-Melgar/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" target="_blank"></a>
 </p>
 
 ---
